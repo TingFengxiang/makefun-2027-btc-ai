@@ -4,4 +4,9 @@
 Prints the entry text.
 """
 
-print("""By the end of 2027, Bitcoin will still be under $100,000 and most AI agents will still be demos with a human on standby, because neither ships on hype alone.""")
+# The prediction, in three parts: Bitcoin, AI agents, the reason.
+BTC = "By the end of 2027, Bitcoin will still be under $100,000"
+AGENTS = "and most AI agents will still be demos with a human on standby,"
+REASON = "because neither ships on hype alone."
+
+print(f"{BTC} {AGENTS} {REASON}")
